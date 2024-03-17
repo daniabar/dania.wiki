@@ -63,7 +63,7 @@ Edugate is a newly established platform, service, or organization related to edu
 
 ![file](https://github.com/daniabar/dania/assets/163133700/8c480fa0-0cde-4d67-a25b-4729bdc80483)
 
-## Summary
+## Table of contents
 
 | Topic | Summary |
 |-----------------------------------|--------------------------------------------------|
