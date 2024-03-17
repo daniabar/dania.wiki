@@ -8,7 +8,7 @@ In this topic, you will learn how to get started using ASU Edugate and dealing w
 
 3. [How to check the Attendance?](https://github.com/daniabar/dania/wiki/Getting-Started-With-ASU-Edugate/_edit#how-to-check-the-attendance)
 
-4. [How to submit a task?](https://github.com/daniabar/dania/wiki/Getting-Started-With-ASU-Edugate/_edit#how-to-submit-an-assignment)
+4. [How to submit an assignment?](https://github.com/daniabar/dania/wiki/Getting-Started-With-ASU-Edugate/_edit#how-to-submit-an-assignment)
 
 ## What is the Edugate and what is it used for?
 
