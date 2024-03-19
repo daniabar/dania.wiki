@@ -6,36 +6,36 @@ The Plant E-Care  App represents a cutting-edge solution designed to revolutioni
 Functional Requirements:
 1. The application shall show a login option to the user.
 - The system must allow users to login using a unique identifier (username or email address) and a password.
-* The system must securely store user passwords.
-1.1.2.	The system must enforce minimum password complexity requirements.
-1.2.	Users can login using social media accounts (e.g., Facebook, Google).
-2.	Sign up option.
-2.1.	The system must allow new users to create accounts by providing necessary information (e.g., name, email address, password).
-2.1.1.	The system must enforce password-strength rules during registration.
-2.2.	The system must validate input data for completeness and accuracy.
-3.	Forgot password functionality.
-3.1.	The system must provide a mechanism for users to reset their passwords if they forget them.
-4.	The application shall send notifications to users that enable notifications.
-4.1.	Users can receive push notifications for relevant events and updates.
-5.	The application has Location-Based Weather Access.
-5.1.	Users can allow the application to access their current location.
-5.2.	Users can receive real-time weather information based on their location.
-6.	Plants suggestion.
-6.1.	Users can receive plant recommendations based on their local weather conditions.
-6.2.	Users can view information on suggested plants, including care instructions and growth patterns.
-7.	The application shows the user nearby plant nurseries.
-7.1.	Users can use a map or location-based service to find nearby plant nurseries.
-7.2.	Users can search for specific types of plants within these plant nurseries.
-7.2.1.	Nurseries can update their plant inventory on the app.
-7.2.2.	Users can check the real-time availability of plants in each plant nursery.
-8.	User Interaction.
-8.1.	Users can mark and unmark plants as favorites.
-9.	User Profile.
-9.1.	Users can create and update their profiles.
-9.2.	Users can track preferences, favorite plants, and past interactions.
-10.	The application has user assistance/ support.
-10.1.	Users can access a help or FAQ section within the app.
-10.2.	Users can seek assistance through a customer support system.
+- The system must securely store user passwords.
+- The system must enforce minimum password complexity requirements.
+- Users can login using social media accounts (e.g., Facebook, Google).
+2.Sign up option.
+- The system must allow new users to create accounts by providing necessary information (e.g., name, email address, password).
+- The system must enforce password-strength rules during registration.
+- The system must validate input data for completeness and accuracy.
+3.Forgot password functionality.
+- The system must provide a mechanism for users to reset their passwords if they forget them.
+4.The application shall send notifications to users that enable notifications.
+- Users can receive push notifications for relevant events and updates.
+5.The application has Location-Based Weather Access.
+- Users can allow the application to access their current location.
+- Users can receive real-time weather information based on their location.
+6.Plants suggestion.
+- Users can receive plant recommendations based on their local weather conditions.
+- Users can view information on suggested plants, including care instructions and growth patterns.
+7.The application shows the user nearby plant nurseries.
+- Users can use a map or location-based service to find nearby plant nurseries.
+- Users can search for specific types of plants within these plant nurseries.
+- Nurseries can update their plant inventory on the app.
+- Users can check the real-time availability of plants in each plant nursery.
+8.User Interaction.
+- Users can mark and unmark plants as favorites.
+9.User Profile.
+- Users can create and update their profiles.
+- Users can track preferences, favorite plants, and past interactions.
+10.The application has user assistance/ support.
+- Users can access a help or FAQ section within the app.
+- Users can seek assistance through a customer support system.
 
 •	Non-functional requirements. 
 1.	Performance.
