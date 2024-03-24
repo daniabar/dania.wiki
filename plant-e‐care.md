@@ -1,7 +1,14 @@
+# Constraints
+
+# Actors/Roles
+1. Client
+2. Nursery Owner
+
+# Assumptions
+
 # Introduction
 The Plant E-Care  App represents a cutting-edge solution designed to revolutionize how individuals care for and interact with their plants. As people's schedules grow busier, maintaining optimal conditions for plant health can be challenging. This innovative application leverages smart technology to create a seamless and user-friendly platform that caters to the unique needs of plants, it facilitates the process of searching for specific types and their locations in nurseries near the user.
 
-# Actors
 # Requirements
 Functional Requirements:
 1. The application shall show a login option to the user.
