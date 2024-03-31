@@ -68,6 +68,10 @@ The Plant E-Care  App represents a cutting-edge solution designed to revolutioni
 2. the app shall Clear and concise instructions for users to understand how to care for their plants effectively.
 3. the Dependable shall performance, ensuring that the application functions reliably without crashes or errors.
 
+# ERD
+![plant e-care](https://github.com/daniabar/dania/assets/163130879/06dc108d-8a67-42c8-bd8e-4403f086b2de)
+
+
 
 
 
